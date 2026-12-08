@@ -9,9 +9,11 @@
 
 ## 演示视频
 
-[下载《不积洼步》演示原片（MP4，23.9 MB）](https://raw.githubusercontent.com/FDhzy/bujiwubu/f89883b929e42b51e38e50525c4358d46845c710/docs/media/bujiwubu-demo.mp4)
+[▶ 在线观看《不积洼步》演示](https://fdhzy.github.io/bujiwubu/)
 
-GitHub 文件页不预览这个大小的视频。点上方链接下载后即可播放。
+打开播放页无需下载。视频默认静音；若浏览器未自动播放，点一下播放键即可。
+
+[下载《不积洼步》演示原片（MP4，23.9 MB）](https://raw.githubusercontent.com/FDhzy/bujiwubu/f89883b929e42b51e38e50525c4358d46845c710/docs/media/bujiwubu-demo.mp4)
 
 ## 一、项目概述
 
