@@ -1,6 +1,11 @@
 # 不积洼步（Blind Navigation Assistant）
 
-> 本项目为 **2026 年初参赛作品**，参加魔搭社区（ModelScope）与 Datawhale 发起的 **AI Hackathon Tour 2026 高校联赛**，赛道 3「小有可为」公益应用。该届全国总决赛于 **2026 年 3 月 21 日**在南京举行，见[主办方赛事记录](https://www.modelscope.cn/events/179)。
+## 参赛经历
+
+- **赛事与时间**：2026 年初，参加魔搭社区（ModelScope）与 Datawhale 发起的 **AI Hackathon Tour 2026 高校联赛**。
+- **参赛赛道**：赛道 3「小有可为」（公益应用）。
+- **比赛成绩**：获得 **复旦大学站第三名**，并 **入围全国总决赛**。
+- **全国总决赛**：2026 年 3 月 21 日在南京举行。见[主办方赛事记录](https://www.modelscope.cn/events/179)。
 
 ## 一、项目概述
 
